@@ -32,6 +32,11 @@ description: go-admin 是基于 Gin + Vue 3 + Element Plus 的开源前后端分
 keywords: [golang 后台管理系统, gin vue admin, 开源后台管理框架, go 权限管理系统, 中后台脚手架]
 ---
 
+## 开始了解与开发
+
+- [版本与环境兼容性](/guide/compatibility)：选择已发布的前后端与依赖。
+- [Codex 可复现实战](/intro/advanced/ai-product-code-search)：从真实商品管理模块开始，使用测试验证修改。
+
 ## 反馈与共建
 
 请访问 [GitHub](https://github.com/go-admin-team/go-admin) 或加入讨论群：

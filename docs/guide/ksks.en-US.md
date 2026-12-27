@@ -2,9 +2,11 @@
 title: Quick Start
 order: 20
 toc: content
-description: Get go-admin running in five minutes — clone the backend and frontend, configure a MySQL data source, run migrate to initialise the database, start both services, and troubleshoot common startup errors.
+description: Get go-admin running — clone the backend and frontend, configure a MySQL data source, run migrate to initialise the database, start both services, and troubleshoot common startup errors.
 keywords: [go-admin installation, go-admin quick start, golang admin panel setup, gin vue project startup]
 ---
+
+See [Version and Environment Compatibility](/en-US/guide/compatibility) for the tested release pair and SQLite quick evaluation. This guide primarily uses MySQL.
 
 go-admin is split into a backend and a frontend, started separately: the backend [go-admin](https://github.com/go-admin-team/go-admin) and the frontend [go-admin-ui](https://github.com/go-admin-team/go-admin-ui). This page covers the backend first, then the frontend.
 
@@ -12,7 +14,7 @@ Here's the overall flow before diving in:
 
 | Stage | Step | Notes |
 | --- | --- | --- |
-| Backend | Prerequisites | Go 1.26+, Go Modules enabled |
+| Backend | Prerequisites | Go 1.27.1+ (v2.8.0), Go Modules enabled |
 | Backend | Clone and build | clone the repo, run `go build` |
 | Backend | Configure the data source | edit the database connection in `config/settings.yml` |
 | Backend | Create the database | an empty database, utf8mb4 charset |
@@ -27,7 +29,7 @@ The whole thing takes about 20 minutes when it goes smoothly, most of it spent d
 ## Prerequisites<Badge>go-admin</Badge>
 
 :::info
-Go version >= 1.26 (whatever `go.mod` in the repository declares takes precedence), with `GO111MODULE=on` (Go Modules mode).
+Backend v2.8.0 declares Go 1.27.1 as its minimum; for other versions consult their `go.mod`. Modern Go enables modules by default.
 :::
 
 [Configuring Go environment variables](/en-US/guide/env)

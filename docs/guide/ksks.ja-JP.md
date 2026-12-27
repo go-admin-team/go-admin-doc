@@ -2,9 +2,11 @@
 title: クイックスタート
 order: 20
 toc: content
-description: 5 分で go-admin を動かす手順です。フロントエンド・バックエンドのコードを取得し、MySQL データソースを設定し、migrate でデータベースを初期化し、バックエンドとフロントエンドを起動します。よくある起動エラーの対処法も含みます。
+description: go-admin を起動する手順です。フロントエンド・バックエンドのコードを取得し、MySQL データソースを設定し、migrate でデータベースを初期化し、バックエンドとフロントエンドを起動します。よくある起動エラーの対処法も含みます。
 keywords: [go-admin インストール, go-admin クイックスタート, golang 管理画面 構築, gin vue プロジェクト起動]
 ---
+
+検証したリリースと SQLite の手順は [バージョンと動作環境の互換性](/ja-JP/guide/compatibility) を参照してください。このガイドは主に MySQL を使用します。
 
 go-admin はフロントエンドとバックエンドが分離しているため、2 つのプロジェクトをそれぞれ起動する必要があります。バックエンドの [go-admin](https://github.com/go-admin-team/go-admin) と、フロントエンドの [go-admin-ui](https://github.com/go-admin-team/go-admin-ui) です。この記事ではバックエンド、フロントエンドの順に説明します。
 
@@ -12,7 +14,7 @@ go-admin はフロントエンドとバックエンドが分離しているた�
 
 | 段階 | 手順 | 説明 |
 | --- | --- | --- |
-| バックエンド | 環境準備 | Go 1.26 以上、Go Modules を有効化 |
+| バックエンド | 環境準備 | Go 1.27.1 以上（v2.8.0）、Go Modules を有効化 |
 | バックエンド | 取得とビルド | リポジトリを clone して `go build` を実行 |
 | バックエンド | データソース設定 | `config/settings.yml` のデータベース接続を編集 |
 | バックエンド | データベース作成 | 空のデータベースを作成（文字コードは utf8mb4） |
@@ -27,7 +29,7 @@ go-admin はフロントエンドとバックエンドが分離しているた�
 ## 環境準備<Badge>go-admin</Badge>
 
 :::info
-Go のバージョンが 1.26 以上であること（リポジトリの `go.mod` の記述が優先されます）、また `GO111MODULE=on`（Go Modules モード）になっていることを確認してください。
+v2.8.0 の `go.mod` は Go 1.27.1 を最低要件として指定します。他のバージョンは各 `go.mod` を確認してください。近年の Go では Modules がデフォルトで有効です。
 :::
 
 [Go の環境変数を設定する](/ja-JP/guide/env)

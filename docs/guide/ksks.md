@@ -2,9 +2,11 @@
 title: 快速开始
 order: 20
 toc: content
-description: 五分钟跑起 go-admin：下载前后端代码、配置 MySQL 数据源、执行 migrate 初始化数据库、启动后端与前端服务，包含常见启动报错的排查方法。
+description: 从零启动 go-admin：下载前后端代码、配置 MySQL 数据源、执行 migrate 初始化数据库、启动后端与前端服务，包含常见启动报错的排查方法。
 keywords: [go-admin 安装教程, go-admin 快速开始, golang 后台管理系统搭建, gin vue 项目启动]
 ---
+
+版本与环境要求见[版本与环境兼容性](/guide/compatibility)，本文以 MySQL 路径为主。如只想快速体验，可从该页的 SQLite 步骤开始。
 
 go-admin 前后端分离，需要分别启动两个项目：后端 [go-admin](https://github.com/go-admin-team/go-admin) 与前端 [go-admin-ui](https://github.com/go-admin-team/go-admin-ui)。本文按先后端、后前端的顺序说明。
 
@@ -12,7 +14,7 @@ go-admin 前后端分离，需要分别启动两个项目：后端 [go-admin](ht
 
 | 阶段 | 步骤 | 说明 |
 | --- | --- | --- |
-| 后端 | 环境准备 | Go 1.26 及以上，开启 Go Modules |
+| 后端 | 环境准备 | Go 1.27.1 及以上（v2.8.0），开启 Go Modules |
 | 后端 | 下载与编译 | clone 仓库并执行 `go build` |
 | 后端 | 配置数据源 | 修改 `config/settings.yml` 中的数据库连接 |
 | 后端 | 创建数据库 | 建一个空库，字符集 utf8mb4 |
@@ -27,7 +29,7 @@ go-admin 前后端分离，需要分别启动两个项目：后端 [go-admin](ht
 ## 环境准备<Badge>go-admin</Badge>
 
 :::info
-请注意 Go version >= 1.26（以仓库 `go.mod` 中的声明为准），并且 GO111MODULE=on (Go Module 模式)；
+后端 v2.8.0 的 `go.mod` 声明最低 Go 1.27.1；其他版本以其 `go.mod` 为准。Go Modules 在现代 Go 中默认启用。
 :::
 
 [如需配置 go 环境变量请进入](/guide/env)
