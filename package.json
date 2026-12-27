@@ -5,7 +5,8 @@
   "license": "MIT",
   "packageManager": "pnpm@9.15.1",
   "scripts": {
-    "build": "dumi build && node scripts/postbuild-seo.mjs",
+    "build": "node --test scripts/postbuild-geo.test.mjs && dumi build && node scripts/postbuild-seo.mjs && node scripts/postbuild-geo.mjs",
+    "test:geo": "node --test scripts/postbuild-geo.test.mjs",
     "dev": "dumi dev",
     "start": "npm run dev"
   },
