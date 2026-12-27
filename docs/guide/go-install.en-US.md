@@ -2,7 +2,7 @@
 title: Go Environment
 order: 30
 toc: content
-description: Setting up a Go development environment for go-admin — installing Go on Windows, macOS and Linux, configuring GOPATH and a mirror proxy, and verifying the install. go-admin requires Go 1.26 or later.
+description: Setting up a Go development environment for go-admin — installing Go on Windows, macOS and Linux, configuring GOPATH and a mirror proxy, and verifying the install. go-admin requires Go 1.27.1 or later (v2.8.0).
 keywords: [go environment setup, golang installation guide, go version requirement, goproxy mirror configuration]
 ---
 
@@ -50,14 +50,14 @@ Check the Go version:
 
 ```sh
 $ go version
-go version go1.26.5 darwin/arm64
+go version go1.27.1 darwin/arm64
 ```
 
-This confirms the install worked — `go1.26.5 darwin/arm64` here, since this was run on macOS (hence `darwin`). The string reflects whatever OS you're on; Windows and Linux will show something different.
+This confirms the install worked — `go1.27.1 darwin/arm64` here, since this was run on macOS (hence `darwin`). The string reflects whatever OS you're on; Windows and Linux will show something different.
 
 :::warning
-**go-admin requires Go 1.26 or later**, per the `go` directive in the repository's `go.mod`.
-An older version fails outright at the `go build` step.
+**go-admin requires Go 1.27.1 or later (v2.8.0)**, per the `go` directive in the repository's `go.mod`.
+If the installed toolchain is too old, Go may select or download the required toolchain (`GOTOOLCHAIN=auto`); otherwise the build fails. Run `go version` inside the project to check the actual toolchain. See [Version and Environment Compatibility](/en-US/guide/compatibility).
 :::
 
 :::warning

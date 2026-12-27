@@ -15,7 +15,7 @@ Go Modules is Go's official dependency management approach, the default and only
 `go.mod` describes a project's dependencies, with three parts:
 
 1. **Module name** — packages inside the project reference each other through it; go-admin's module name is `go-admin`.
-2. **Go version** — declares the minimum Go version the project requires; go-admin currently requires 1.26.
+2. **Go version** — declares the minimum Go version the project requires; go-admin v2.8.0 declares Go 1.27.1. For other versions, check the matching tag and [compatibility guide](/en-US/guide/compatibility).
 3. **Dependency list** — direct and indirect dependencies (the latter marked `// indirect`).
 
 `go.sum` records the checksum of every dependency, used to confirm the code you download matches what was first pulled in.

@@ -85,6 +85,7 @@ export function renderMarkdown(doc, route) {
 const GROUPS = [
   ['Getting started / 快速开始', [
     ['/guide/ksks/', 'Install, configure and start the separate backend and frontend.'],
+    ['/guide/compatibility/', 'Pinned release pair, toolchain and database requirements, verification scope.'],
     ['/guide/norm/', 'Project structure and coding conventions.'],
     ['/guide/xmbs/', 'Production deployment, Docker and reverse proxy.'],
     ['/guide/faq/', 'Troubleshooting installation, configuration and database errors.'],
@@ -105,6 +106,7 @@ const GROUPS = [
     ['/intro/advanced/tutorial0420/', 'Generate business code.'],
     ['/intro/advanced/tutorial0450/', 'Configure role permissions for generated features.'],
     ['/intro/advanced/ai-gen-code/', 'AI-assisted development guidance; verify API signatures in the matching source tag.'],
+    ['/intro/advanced/ai-product-code-search/', 'Reproducible AI-assisted product code search with reference patch, SQLite and browser tests.'],
     ['/frontend/ai/', 'AI-assisted frontend development (Chinese).'],
   ]],
   ['Support / 帮助', [

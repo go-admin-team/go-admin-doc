@@ -31,6 +31,11 @@ description: go-admin は Gin、Vue 3、Element Plus をベースにしたオー
 keywords: [golang 管理画面, gin vue admin, オープンソース 管理画面 フレームワーク, go rbac, 管理画面 スキャフォールド]
 ---
 
+## 開発を始める
+
+- [バージョンと動作環境](/ja-JP/guide/compatibility)：正式リリースと開発環境の選択。
+- [Codex 実践例（英語）](/en-US/intro/advanced/ai-product-code-search)：実際のデモモジュールとテストを使います。
+
 ## フィードバック
 
 本サイトは <https://www.go-admin.pro> で公開されており、ソースは [go-admin-doc](https://github.com/go-admin-team/go-admin-doc) にあります（[dumi](https://d.umijs.org/) を使用して構築）。修正提案や Pull Request を歓迎します。

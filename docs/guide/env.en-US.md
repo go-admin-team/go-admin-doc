@@ -11,7 +11,7 @@ keywords: [go environment variables, GOPATH setup, configure go env on windows, 
 Go's behaviour is controlled by a handful of environment variables. This page covers the ones relevant to go-admin development and how to set them on each OS.
 
 :::info
-On Go 1.16 or later (go-admin requires 1.26+), `GO111MODULE` already defaults to `on` — **you usually don't need to set it manually**.
+On Go 1.16 or later (go-admin requires 1.27.1+ (v2.8.0)), `GO111MODULE` already defaults to `on` — **you usually don't need to set it manually**.
 The one that actually needs configuring is typically `GOPROXY` — fetching modules directly from `proxy.golang.org` can be slow or unreachable on some networks, and a mirror such as `goproxy.cn` (which works globally, not just in mainland China) fixes that.
 
 :::

@@ -31,6 +31,11 @@ description: go-admin is an open-source admin scaffold built on Gin, Vue 3 and E
 keywords: [golang admin system, gin vue admin, open source admin framework, go rbac, admin scaffold]
 ---
 
+## Start building
+
+- [Version and environment compatibility](/en-US/guide/compatibility): choose a release pair and toolchain.
+- [Reproducible Codex example](/en-US/intro/advanced/ai-product-code-search): start from the real product module and verify behavior with tests.
+
 ## Feedback
 
 Please open an issue on [GitHub](https://github.com/go-admin-team/go-admin) if you run into a problem or have a suggestion.

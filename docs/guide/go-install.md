@@ -2,7 +2,7 @@
 title: Go 环境
 order: 30
 toc: content
-description: go-admin 的 Go 开发环境搭建教程：在 Windows、macOS、Linux 上安装 Go，配置 GOPATH 与国内代理，验证安装结果。go-admin 要求 Go 1.26 及以上。
+description: go-admin 的 Go 开发环境搭建教程：在 Windows、macOS、Linux 上安装 Go，配置 GOPATH 与国内代理，验证安装结果。go-admin 要求 Go 1.27.1 及以上（v2.8.0）。
 keywords: [go 环境安装, golang 安装教程, go 版本要求, goproxy 国内代理配置]
 ---
 
@@ -50,14 +50,14 @@ Go 官网提供了各平台的安装指引，访问 [https://golang.org/doc/inst
 
 ```sh
 $ go version
-go version go1.26.5 darwin/arm64
+go version go1.27.1 darwin/arm64
 ```
 
-看到以上信息说明当前工作环境已经安装成功了`go1.26.5 darwin/arm64`，当前笔者因为是 MacOS 所以提示的是`darwin`。这个信息会根据操作系统当前安装的版本提示。`windows`和`linux` 会有所不同；
+看到以上信息说明当前工作环境已经安装成功了`go1.27.1 darwin/arm64`，当前笔者因为是 MacOS 所以提示的是`darwin`。这个信息会根据操作系统当前安装的版本提示。`windows`和`linux` 会有所不同；
 
 :::warning
-**go-admin 要求 Go 1.26 及以上**，以仓库 `go.mod` 中的 `go` 指令为准。
-版本过低会在 `go build` 阶段直接报错。
+**go-admin 要求 Go 1.27.1 及以上（v2.8.0）**，以仓库 `go.mod` 中的 `go` 指令为准。
+若本机工具链低于要求，Go 可能自动选择/下载所需工具链（`GOTOOLCHAIN=auto`）；否则构建会失败。在项目目录内运行 `go version` 确认实际使用的工具链。详见[版本与环境兼容性](/guide/compatibility)。
 :::
 
 :::warning

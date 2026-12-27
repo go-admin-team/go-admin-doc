@@ -1,0 +1,23 @@
+diff --git a/src/api/demo/product.ts b/src/api/demo/product.ts
+index 9cd6084..3f0c572 100644
+--- a/src/api/demo/product.ts
++++ b/src/api/demo/product.ts
+@@ -26,2 +26,3 @@ export interface ProductQuery {
+   name?: string
++  code?: string
+   status?: string
+diff --git a/src/views/demo/product/index.vue b/src/views/demo/product/index.vue
+index a0d4fbd..55c60ed 100644
+--- a/src/views/demo/product/index.vue
++++ b/src/views/demo/product/index.vue
+@@ -9,2 +9,5 @@
+         </el-form-item>
++        <el-form-item :label="$t('demo.code')">
++          <el-input v-model="table.query.code" :placeholder="$t('demo.codePlaceholder')" clearable />
++        </el-form-item>
+         <el-form-item :label="$t('demo.status')">
+@@ -129,3 +132,3 @@ const table = useTable<Product, ProductQuery>({
+   idKey: 'id',
+-  defaultQuery: () => ({ name: undefined, status: undefined })
++  defaultQuery: () => ({ name: undefined, code: undefined, status: undefined })
+ })
